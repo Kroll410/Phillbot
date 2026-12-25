@@ -18,7 +18,7 @@ primary_region = "fra"
   internal_port = 8080
   force_https = true
   auto_stop_machines = false   # таймери й EventSub мають працювати постійно
-  auto_start_machines = true
+  auto_start_machines = false  # інакше будь-який візит на сайт запускає зупинену машину
   min_machines_running = 1
 
   [[http_service.checks]]
